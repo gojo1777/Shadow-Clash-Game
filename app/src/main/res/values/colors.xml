@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shadow_black">#FF0D0D11</color>
+    <color name="shadow_dark">#FF15151F</color>
+    <color name="shadow_purple">#FF8A2BE2</color>
+    <color name="shadow_gold">#FFFFD700</color>
+    <color name="shadow_crimson">#FFE53935</color>
+</resources>

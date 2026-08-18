@@ -1,0 +1,8 @@
+{
+  "name": "Shadow Clash",
+  "description": "3D fast-paced mobile action fighting game with katana combat, shadow counter, parry timing, boss battles, and skill mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
